@@ -1,0 +1,40 @@
+{
+	"base": "https://cdn.jsdelivr.net/gh/songnguxyz/ToA-models@main/",
+	"characters": [
+		{
+			"name": "Milky Way Cookie",
+			"models": [
+				{
+					"id": "Milky Way Cookie (Battle)",
+					"label": "Milky Way Cookie (Battle)",
+					"skin": "Battle",
+					"file": "Milky%20Way%20Cookie/Milky%20Way%20Cookie%20%28Battle%29.glb"
+				},
+				{
+					"id": "Milky Way Cookie (Lobby)",
+					"label": "Milky Way Cookie (Lobby)",
+					"skin": "Lobby",
+					"file": "Milky%20Way%20Cookie/Milky%20Way%20Cookie%20%28Lobby%29.glb"
+				},
+				{
+					"id": "Milky Way Cookie (Dialogue)",
+					"label": "Milky Way Cookie (Dialogue)",
+					"skin": "Dialogue",
+					"file": "Milky%20Way%20Cookie/Milky%20Way%20Cookie%20%28Dialogue%29.glb"
+				},
+				{
+					"id": "Milky Way Cookie (Outgame NPC)",
+					"label": "Milky Way Cookie (Outgame NPC)",
+					"skin": "Outgame NPC",
+					"file": "Milky%20Way%20Cookie/Milky%20Way%20Cookie%20%28Outgame%20NPC%29.glb"
+				},
+				{
+					"id": "Milky Way Cookie (NPC Chair)",
+					"label": "Milky Way Cookie (NPC Chair)",
+					"skin": "NPC Chair",
+					"file": "Milky%20Way%20Cookie/Milky%20Way%20Cookie%20%28NPC%20Chair%29.glb"
+				}
+			]
+		}
+	]
+}
