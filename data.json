@@ -1,0 +1,16 @@
+{
+	"base": "https://cdn.jsdelivr.net/gh/songnguxyz/ToA-models@main/",
+	"characters": [
+		{
+			"name": "Stardust Cookie",
+			"models": [
+				{
+					"id": "Stardust Cookie (Dialogue)",
+					"label": "Stardust Cookie (Dialogue)",
+					"skin": "Dialogue",
+					"file": "Stardust%20Cookie/Stardust%20Cookie%20%28Dialogue%29.glb"
+				}
+			]
+		}
+	]
+}
